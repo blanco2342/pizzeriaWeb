@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Ristorante</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            margin: 0;
+            background-color: #f7f7f7;
+        }
+
+        /* Menu laterale */
+        .sidebar {
+            width: 200px;
+            background-color: #333;
+            color: white;
+            height: 100vh;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .sidebar h2 {
+            color: #ffcc00;
+            text-align: center;
+        }
+
+        .sidebar a {
+            color: white;
+            text-decoration: none;
+            display: block;
+            margin: 15px 0;
+        }
+
+        .sidebar a:hover {
+            text-decoration: underline;
+        }
+
+        /* Contenuto principale */
+        .content {
+            padding: 20px;
+            flex-grow: 1;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        .sezione {
+            margin-bottom: 40px;
+        }
+
+        .sezione ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .sezione li {
+            padding: 5px 0;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .prezzo {
+            font-weight: bold;
+            color: #ffcc00;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- MENU LATERALE -->
+    <div class="sidebar">
+        <h2>MENU</h2>
+        <a href="#pizze">Pizze</a>
+        <a href="#dolci">Dolci</a>
+        <a href="#bevande">Bevande</a>
+    </div>
+
+    <!-- CONTENUTO PRINCIPALE -->
+    <div class="content">
+        <h1>Benvenuto nel nostro ristorante!</h1>
+
+        <div class="sezione" id="pizze">
+            <h2>Pizze</h2>
+            <ul>
+                <li>Margherita <span class="prezzo">€7,00</span></li>
+                <li>Diavola <span class="prezzo">€8,50</span></li>
+                <li>Quattro Formaggi <span class="prezzo">€9,00</span></li>
+                <li>Capricciosa <span class="prezzo">€8,50</span></li>
+            </ul>
+        </div>
+
+        <div class="sezione" id="dolci">
+            <h2>Dolci</h2>
+            <ul>
+                <li>Tiramisù <span class="prezzo">€4,50</span></li>
+                <li>Panna Cotta <span class="prezzo">€3,80</span></li>
+                <li>Cheesecake <span class="prezzo">€5,00</span></li>
+            </ul>
+        </div>
+
+        <div class="sezione" id="bevande">
+            <h2>Bevande</h2>
+            <ul>
+                <li>Acqua <span class="prezzo">€1,50</span></li>
+                <li>Coca-Cola <span class="prezzo">€2,50</span></li>
+                <li>Birra <span class="prezzo">€3,00</span></li>
+                <li>Vino della casa <span class="prezzo">€4,00</span></li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+</html>
